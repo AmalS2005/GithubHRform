@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/cart-GithubHRform/static/css/main.a1f2640b.css",
+    "main.js": "/cart-GithubHRform/static/js/main.3658ab54.js",
+    "static/js/453.d384ba68.chunk.js": "/cart-GithubHRform/static/js/453.d384ba68.chunk.js",
+    "static/media/SMHRail.png": "/cart-GithubHRform/static/media/SMHRail.62191a48af76a8aaee01.png",
+    "index.html": "/cart-GithubHRform/index.html",
+    "main.a1f2640b.css.map": "/cart-GithubHRform/static/css/main.a1f2640b.css.map",
+    "main.3658ab54.js.map": "/cart-GithubHRform/static/js/main.3658ab54.js.map",
+    "453.d384ba68.chunk.js.map": "/cart-GithubHRform/static/js/453.d384ba68.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a1f2640b.css",
+    "static/js/main.3658ab54.js"
+  ]
+}
